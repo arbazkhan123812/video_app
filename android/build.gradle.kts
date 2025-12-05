@@ -5,7 +5,7 @@ allprojects {
     }
 }
 buildscript {
-  ext.kotlin_version = '1.8.0'
+  ext.kotlin_version = '1.9.0'
 }
 
 val newBuildDir: Directory =
